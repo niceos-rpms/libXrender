@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libxrender:libxrender:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libX11-devel"
+    ],
+    "Provides": [
+      "pkgconfig(xrender)"
+    ],
+    "Requires": [
+      "libX11",
+      "libXrender = 0.9.12-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libXrender@0.9.12-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d39447cfc228c4e222346f7d94c05f40205216b41083da7e184458ea1b31779d",
+  "metadata_format": 2,
+  "package_dir": "libXrender",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libXrender.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libXrender-0.9.12.tar.xz",
+        "gost12": "2b2793f70db4c641c9305eafce9524785f705d6c6e2657f7378d81f45439e11a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libXrender-0.9.12.tar.xz",
+        "remote_url": "http://ftp.x.org/pub/individual/lib/libXrender-0.9.12.tar.xz",
+        "sha256": "b832128da48b39c8d608224481743403ad1691bf4e554e4be9c174df171d1b97",
+        "size": 310432,
+        "token": "http://ftp.x.org/pub/individual/lib/libXrender-0.9.12.tar.xz",
+        "wanted": "libXrender-0.9.12.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.9.12-1",
+    "gost12": "34b623ddececec7fa7417d808db49dce1c1295aebe5de2ed58f00b3a50f5928c",
+    "license": "MIT",
+    "name_tag": "libXrender",
+    "preprocessed_sha256": "3c7311dfd62024e4b0cd922198507d2702711f4f2489cfac648a9bd2dfdfa2ff",
+    "release": "1",
+    "sha256": "92c4f762e09e2439fc0e9f870b16e679adadc3c4df8520396e1c443a103d14a8",
+    "summary": "Library for the X11 Render extension",
+    "url": "http://www.x.org/",
+    "version": "0.9.12"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.x.org",
+      "www.x.org"
+    ]
+  }
+}

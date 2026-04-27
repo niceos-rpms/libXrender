@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libXrender-0.9.12.tar.xz",
+      "gost12": "2b2793f70db4c641c9305eafce9524785f705d6c6e2657f7378d81f45439e11a",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libXrender-0.9.12.tar.xz",
+      "remote_url": "http://ftp.x.org/pub/individual/lib/libXrender-0.9.12.tar.xz",
+      "sha256": "b832128da48b39c8d608224481743403ad1691bf4e554e4be9c174df171d1b97",
+      "size": 310432,
+      "token": "http://ftp.x.org/pub/individual/lib/libXrender-0.9.12.tar.xz",
+      "wanted": "libXrender-0.9.12.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libXrender",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.9.12-1",
+    "name": "libXrender",
+    "release": "1",
+    "version": "0.9.12"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libXrender.spec",
+    "gost12": "34b623ddececec7fa7417d808db49dce1c1295aebe5de2ed58f00b3a50f5928c",
+    "preprocessed_sha256": "3c7311dfd62024e4b0cd922198507d2702711f4f2489cfac648a9bd2dfdfa2ff",
+    "sha256": "92c4f762e09e2439fc0e9f870b16e679adadc3c4df8520396e1c443a103d14a8"
+  }
+}

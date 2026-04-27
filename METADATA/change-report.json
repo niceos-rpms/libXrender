@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libXrender",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.9.12-1",
+        "old": "0.9.12-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libXrender",
+        "old": "libXrender"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.9.12",
+        "old": "0.9.12"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libXrender-0.9.12.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "92c4f762e09e2439fc0e9f870b16e679adadc3c4df8520396e1c443a103d14a8",
+      "exists_in_core": true,
+      "new_sha256": "92c4f762e09e2439fc0e9f870b16e679adadc3c4df8520396e1c443a103d14a8",
+      "old_lock_sha256": "92c4f762e09e2439fc0e9f870b16e679adadc3c4df8520396e1c443a103d14a8"
+    },
+    "spec_file": "libXrender.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libXrender",
+  "run_id": "20260427T175349Z"
+}
